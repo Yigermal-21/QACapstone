@@ -1,0 +1,38 @@
+[
+  {
+    "id": "TC_Rec_01",
+    "description": "Add valid candidate",
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "johndoe@example.com",
+    "contact": "+123456789",
+    "jobTitle": "Software Engineer"
+  },
+  {
+    "id": "TC_Rec_02",
+    "description": "Missing mandatory fields",
+    "firstName": "",
+    "lastName": "Doe",
+    "email": "",
+    "contact": "+123456789",
+    "jobTitle": "Software Engineer"
+  },
+  {
+    "id": "TC_Rec_03",
+    "description": "Search by name",
+    "searchName": "John Doe"
+  },
+  {
+    "id": "TC_Rec_04",
+    "description": "Search by status",
+    "searchStatus": "Shortlisted"
+  },
+ {
+  "id": "TC_Rec_05",
+  "description": "Update candidate",
+  "candidateName": "John Doe",
+  "newFirstName": "Jonathan",
+  "newEmail": "jonathan.doe@example.com"
+}
+
+]

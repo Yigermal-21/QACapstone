@@ -1,0 +1,31 @@
+[
+  {
+    "id": "TC_Login_01",
+    "description": "Valid login",
+    "username": "Admin",
+    "password": "admin123",
+    "expectedResult": "Dashboard"
+  },
+  {
+    "id": "TC_Login_02",
+    "description": "Invalid password",
+    "username": "user1234",
+    "password": "InvalidPass",
+    "expectedResult": "Invalid credentials"
+  },
+  {
+    "id": "TC_Login_03",
+    "description": "Empty fields",
+    "username": "",
+    "password": "",
+    "expectedResult": "Required"
+  },
+  {
+    "id": "TC_Login_04",
+    "description": "Account lock after failed attempts",
+    "username": "user1234",
+    "password": "InvalidPass",
+    "expectedResult": "Account locked"
+  }
+    
+]

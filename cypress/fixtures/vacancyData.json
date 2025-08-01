@@ -1,0 +1,26 @@
+[
+  {
+    "id": "TC_VAC_001",
+    "vacancyName": "Graphics Designer",
+    "jobTitle": "QA Engineer",
+    "description": "Responsible for automated test scripts and regression testing",
+    "hiringManager": "Joseph Evans",
+    "numberOfPositions": "2"
+  },
+  {
+    "id": "TC_VAC_002",
+    "vacancyName": "",
+    "jobTitle": "",
+    "description": "Validation for empty fields",
+    "hiringManager": "",
+    "numberOfPositions": ""
+  },
+  {
+    "id": "TC_VAC_003",
+    "filter": {
+      "jobTitle": "QA Engineer",
+      "hiringManager": "Joseph Evans",
+      "status": "Active"
+    }
+  }
+]
